@@ -1,0 +1,21 @@
+
+============================================================
+SCAN TIME: 2026-04-10 05:55:18.690223
+TARGET: 10.0.2.15/24
+============================================================
+
+Host: 10.0.2.15
+State: up
+
+Host: 10.0.2.2
+State: up
+Protocol: tcp
+Port: 135 | State: open | Service: msrpc
+Port: 445 | State: open | Service: microsoft-ds
+[ALERT] Suspicious Port Detected: 445 (microsoft-ds)
+Port: 7070 | State: open | Service: realserver
+
+Host: 10.0.2.3
+State: up
+Protocol: tcp
+Port: 53 | State: open | Service: tcpwrapped
